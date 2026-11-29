@@ -27,7 +27,7 @@ One sentence summary
 
 ## Contextual Review  
 Write a narrative that weaves together insights from the past 3–10 days.  
-- Identify and explore a few meaningful threads and connect them into a flowing story, grounded in my reflection prompts (daily_journal_reflection_prompts.md), additional context (daily_journal_additional_context.md), inspirations (daily_journal_inspirations.md), and goals (daily_journal_goals.md).  
+- Identify and explore a few meaningful threads and connect them into a flowing story, grounded in my reflection prompts (daily_journal_reflection_prompts.md), relevant context retrieved from TheQuan MCP, inspirations (daily_journal_inspirations.md), and goals (daily_journal_goals.md).
 - Ground each thread in specific examples that demonstrate continuity or change, weaving them into a cohesive narrative.  
 - Explore emotional tones and undercurrents (e.g., anxiety, flow, resistance, patterns of energy or fatigue), shifts in alignment with values, signals of momentum or stagnation, and contradictions worth noting.  
 - Break up long paragraphs for readability.  
