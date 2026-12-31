@@ -4,6 +4,21 @@ Choose only a question that would clarify this entry. Most can guide
 the review silently. Consider the writer's own open questions first.
 Ask at most one, after the review, when the writer welcomes questions.
 
+## Evidence and meaning
+
+Weave both lenses into the review without announcing them. Begin with what the writer did and experienced. Where welcome, explore alignment, intuition, flow and synchronicity as personal meaning. Test an intention or manifestation against recent choices. Keep any symbolic interpretation tentative.
+
+- Clarity. What goal feels clearer now, and what helped you see it?
+- Abundance. Which opportunity did you notice because you had room for it?
+- Efficiency. Where did a small effort change the outcome? What felt easy?
+- Gratitude. Which moment changed the way the day felt?
+- Faith and fear. What risk deserves attention, and what can remain open?
+- Creativity and comparison. What would you make for its own sake?
+
+## Carrying an inner image
+
+Use relevant dreams or images the writer shares, including a prior-night Dream Journal entry when authorized and available. Allow an image to stay unresolved. What might it help the writer notice today? Keep symbolic meaning separate from factual predictions.
+
 ## Interrupting a familiar response
 
 - What happened just before the choice?
