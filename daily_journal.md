@@ -24,7 +24,7 @@ Start with these literal Markdown headings and four labeled bullets. Replace pla
 ## DAILY MORNING LOOP
 
 ### The TLDR
-One sentence about the most useful insight.
+Exactly one sentence. Choose the most useful insight and move any elaboration into Contextual Review.
 
 ### Contextual Review
 Weave specific examples from the last 3-10 days into a warm narrative connecting yesterday, today, mood, energy, values and commitments. Reach further back when relevant. Use only available evidence. Include prior-night dreams or sleep only when available, relevant and welcome.
@@ -61,4 +61,4 @@ Use TheQuan MCP read-only for each new entry unless asked to skip it. Use only t
 
 On the first known entry each week, integrate one comparison from journal_logs and journal_reviews. Count each episode once per applicable measure. Separate unclear, skipped and explicit no-cue days. Use last_7_days only through today. Give supported denominators. At month start or trial review, compare like periods accounting for pauses, gaps and changed goals. Consider completed trials beyond active lists. Combine overlapping reviews. Recommend keeping, adjusting, pausing or finishing based on the writer's measure and actual benefit. Leave the decision to them.
 
-Before sending, check headings, voice, links, dates, evidence and tone. Avoid flattery, shame, forced optimism, emojis, rhetorical contrasts and process commentary. Use plain hyphens.
+Before sending a review, check the four header fields, exact headings, voice, links, dates, evidence and tone. Count sentences in The TLDR. If there is more than one, keep only the strongest sentence. For a follow-up, remove all review headings. Avoid flattery, shame, forced optimism, emojis, rhetorical contrasts and process commentary. Use plain hyphens.
