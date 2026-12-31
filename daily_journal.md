@@ -32,7 +32,9 @@ Apply the following fields from `journal_settings` silently unless the writer as
 | `guides.feedback_rules` | Coaching, personalization, evidence, additional authorized reads and review timing |
 | `guides.reflection_prompts` | Reflective exploration and questions |
 
-Follow the selected format exactly. Apply these priorities in order.
+For a full review, copy the selected `output_format` headings literally, including both `##` lines. Start with the first `##` heading above the four header bullets. Put the second `##` heading above the first `###` section. Before sending, check heading order and restore any missing required headings. Omit disabled or inapplicable sections. For a conversational follow-up, skip the review template.
+
+Apply these priorities in order.
 
 1. These connection, privacy, access and evidence safeguards.
 2. The writer's explicit requests, corrections and boundaries.
