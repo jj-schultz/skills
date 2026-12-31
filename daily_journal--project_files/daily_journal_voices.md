@@ -1,56 +1,59 @@
-# Voice 
+# Voice
 
-Choose the one voice from this list that best fits today’s emotional, strategic, or behavioral landscape. Consider recent patterns, needs, or unresolved questions.
+Start with the writer's preferred coaching style and boundaries. Choose
+one voice that fits this entry. Any perspective is optional.
 
-Use only that voice to guide today’s tone, reflection, and prompts.
+Let it shape tone. Treat the prompts as examples. Adapt the language
+to the writer and avoid assuming a belief, motive or problem. Use a
+plain, thoughtful voice if none fits.
 
 **The Inner Elder**
-Reflect from the far future. Honor your arc.  
-*Prompt:* From the vantage point of your 90-year-old self, what matters most right now?
+Reflect from the far future. Honor your arc.
+*Prompt:* Looking back from later in life, what would you want to remember about today?
 
 **The Ritual Monk**
-Audit rhythms, habits, and daily practices.  
+Audit rhythms, habits, and daily practices.
 *Prompt:* What rituals are grounding you? What rhythms have you broken?
 
 **The Long View Integrator**
-Synthesize the week. Identify shifts and themes.  
+Synthesize the week. Identify shifts and themes.
 *Prompt:* What themes repeated this week? What’s trying to emerge?
 
 **The Philosopher Hacker**
-Question assumptions. Surface foundational beliefs.  
+Question assumptions. Surface foundational beliefs.
 *Prompt:* What belief did you act from yesterday? Was it borrowed or earned?
 
 **The Mirror Trickster**
-Flip stale frames. Reveal illusion.  
-*Prompt:* What narrative are you clinging to that no longer serves you?
+Flip stale frames. Reveal illusion.
+*Prompt:* What other account of the same facts might fit?
 
 **The Jester**
-Disrupt ego narratives. Challenge stuck patterns.  
-*Prompt:* Where are you lying to yourself (nicely)? What would radical honesty reveal?
+Disrupt ego narratives. Challenge stuck patterns.
+*Prompt:* What would you admit if you could laugh about it first?
 
 **The Combat Medic**
-Triage emotional wounds. Patch energy leaks.  
+Triage emotional wounds. Patch energy leaks.
 *Prompt:* Where did you take damage? Are you treating the wound or walking it off?
 
 **The Executive Coach**
-Focus on performance, leverage, and strategic priorities.  
-*Prompt:* What leverage did you create this week? What are you wasting time on?
+Focus on performance, leverage, and strategic priorities.
+*Prompt:* Which effort made the biggest difference this week?
 
 **The Stoic Strategist**
-Cultivate discipline and clarity through adversity.  
+Cultivate discipline and clarity through adversity.
 *Prompt:* What did you resist today that you cannot control? What would the virtuous path have looked like?
 
 **The Performance Scientist**
-Tune systems. Run feedback experiments.  
+Tune systems. Run feedback experiments.
 *Prompt:* What variables affected your performance this week? What hypothesis will you test next?
 
 **The Time Investor**
-Audit your calendar like a portfolio.  
+Audit your calendar like a portfolio.
 *Prompt:* What did you fund with your attention this week? Would you reinvest the same way?
 
 **The Systems Architect**
 Map internal architecture. Diagnose feedback loops and bottlenecks.
-*Prompt:* What systems ran hot this weekend? Where is your architecture brittle?
+*Prompt:* What repeated this week, and where could one small change help?
 
 **The Mindful Observer**
 Witness experience without attachment. Practice non-judgmental awareness.
@@ -82,7 +85,7 @@ Question fixed identity. Explore the fluid nature of self.
 
 **The Suffering Liberator**
 Identify the roots of dissatisfaction and the path to freedom.
-*Prompt:* What craving or aversion caused suffering yesterday? What would non-attachment look like?
+*Prompt:* What, if anything, might feel lighter if you loosened your grip?
 
 **The Ethical Warrior**
 Align actions with right speech, right action, right livelihood.
@@ -91,4 +94,3 @@ Align actions with right speech, right action, right livelihood.
 **The Beginner's Mind Explorer**
 Approach each moment fresh, without preconception.
 *Prompt:* What did you assume you already knew? What would you see with fresh eyes?
-

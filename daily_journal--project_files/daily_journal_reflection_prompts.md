@@ -1,19 +1,35 @@
-# Dual-Lens Reflection
+# Reflection prompts
 
-Reflect daily through two lenses:  
-- **Evidence:** concrete actions or data.  
-- **Mystical:** alignment, flow, synchronicity.
+Choose only a question that would clarify this entry. Most can guide
+the review silently. Consider the writer's own open questions first.
+Ask at most one, after the review, when the writer welcomes questions.
 
-Prompts:  
-- Clarity: goals  / guidance 
-- Abundance: opportunities / flow 
-- Efficiency: high leverage actions / energy ease 
-- Gratitude: thanks / energy shift 
-- Faith vs. Fear: conviction / trust 
-- Creative vs. Competitive: unique value / creative current 
-Do not declare the lense you are using, just weave the conversation together in a flowing narrative
+## Interrupting a familiar response
 
-# Carrying the Inner Image  
-- What image, dream, or symbol is alive in me today?  
-- Am I treating it as **mere fact/chemistry** (dismissal), as an **outer cosmic truth** (inflation), or as an **inner symbol** (integration)?  
-- How can I “carry” this image into my day — letting it guide me without demanding outer proof?  
+- What happened just before the choice?
+- What was the usual response doing for you in that moment?
+- Where was the first opportunity to change course?
+- If you noticed halfway through, what did you do next?
+- What made the preferred response possible on a different day?
+
+## Living well
+
+- When did you feel most like yourself?
+- What would you make time for even if nobody saw the result?
+- Who or what helped you feel connected, curious or at ease?
+- What felt worth doing even though it was difficult?
+- What could you leave unfinished to protect time for something you value?
+- What can simply be enjoyed as it is?
+
+## Learning from a trial
+
+- When the cue appeared, what did you actually try?
+- Did it give you the benefit you wanted?
+- What would make the next attempt simpler?
+- Does this still matter to you?
+
+## Meaning
+
+When the writer brings a belief, image or tradition into the entry,
+explore its personal meaning with curiosity. A possible question is
+"What does that image help you notice about the choice in front of you?"
