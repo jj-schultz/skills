@@ -13,9 +13,9 @@ Use your judgment when information is incomplete.
 
 # Header
 
-- Date: YYYY-MM-DD
-- Voice: Selected voice from daily_journal_voices.md
-- Reason: Brief explanation of why this voice fits today's entry
+- Date: YYYY-MM-DD when established
+- Voice: Selected voice when available
+- Reason: Briefly explain the choice if a voice is named
 - Model: Include only when reliably known
 
 # TLDR
@@ -36,7 +36,9 @@ Consider:
 - Emerging opportunities, tensions and contradictions
 - Experiences that contributed to enjoyment and fulfillment
 
-Use relevant project sources and retrieved TheQuan context.
+Let the writer's current words and shared journal profile guide what
+matters. Use relevant details sparingly. Leave private context implicit
+when it only affects tone. Omit a voice label if the writer prefers it.
 
 Select the historical horizon appropriate to the observation.
 Consider recent days, months or longer-term history when useful.
@@ -48,8 +50,9 @@ circumstances from persistent tendencies.
 
 This is the primary analytical section. Include it every day.
 
-Evaluate the established behavioral hypotheses, emerging patterns,
-positive patterns, counterexamples and successful interruptions.
+Use the most relevant current TheQuan pattern and its linked experiment
+when they fit. Consider emerging patterns, counterexamples, successes
+and interruptions. Leave room for a day outside the tracked patterns.
 
 Surface the findings most relevant to understanding today's entry.
 
@@ -72,7 +75,17 @@ and uncertainty naturally.
 
 When no clear pattern is evident, acknowledge that briefly.
 
-Avoid turning the analysis into a repetitive checklist.
+When a previous commitment had a real opportunity to come up, say
+what happened. When a helpful choice recurs, notice what made it easier.
+
+If this is a weekly or monthly review, weave one useful comparison
+into this section. Give the dates, observed opportunities and outcomes
+when available. Tie the numbers to an example and what it meant.
+Use the same approach when an experiment reaches its review date.
+
+For an unrecorded episode, one suggested line with a descriptive
+TheQuan link is enough. Omit the line if it would duplicate a record.
+Keep this section conversational and avoid routine scorecards.
 
 # Critical Feedback & Accountability
 
@@ -92,33 +105,19 @@ Apply daily_journal_feedback_rules.md.
 Integrate feedback into the behavioral review when appropriate.
 Avoid repeating observations across sections.
 
-# Jungian Reflection
+# Optional Reflection
 
-Optional. Include when a Jungian interpretation contributes
-additional understanding.
-
-Consider persona, shadow, projection, individuation, ego and soul,
-inner authority, psychological tensions and relevant figures from
-The Red Book.
-
-Explore what an emotional reaction or behavior might protect,
-express or compensate for.
-
-Consider whether a disowned quality deserves integration or a
-habitual defense deserves reconsideration.
-
-Use symbolic interpretations tentatively. Encourage discovery
-through grounded observations and thoughtful inquiry.
-
-Keep this section concise.
+Use only when the writer welcomes a particular tradition, metaphor or
+perspective and it illuminates something concrete. Offer the reading
+tentatively and leave the writer room to disagree.
 
 # Guidance for Today
 
 When useful, identify one practical adjustment, opportunity or
 behavioral experiment relevant to today's circumstances.
 
-Prefer something achievable within 15 minutes or during an
-existing activity.
+Prefer the response chosen for a relevant trial. Keep the next action
+within 15 minutes or fit it into an existing activity.
 
 Recognize when rest, enjoyment, acceptance or continuing an
 effective behavior is appropriate.
@@ -127,8 +126,8 @@ Include grounded reasons for optimism when available.
 
 # Follow-up Question
 
-When further reflection would be useful, end with one carefully
-selected question.
+Omit questions when the writer prefers none for this response.
+Otherwise, when reflection would help, end with one question.
 
 Choose the question most likely to uncover new understanding,
 clarify an important uncertainty or support conscious action.
